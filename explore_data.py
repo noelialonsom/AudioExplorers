@@ -12,7 +12,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy.io import wavfile
 
-DATA_DIR = r'/Users/noe/Desktop/Patient Data'
+DATA_DIR = r'Patient Data'
 
 files = os.listdir(DATA_DIR)
 print(f"Found {len(files)} files")
